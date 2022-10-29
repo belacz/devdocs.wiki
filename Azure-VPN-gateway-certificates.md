@@ -1,5 +1,5 @@
 # Configure a point-to-site VPN connection using Azure certificate authentication
-
+[https://learn.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-howto-point-to-site-resource-manager-portal](https://learn.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-howto-point-to-site-resource-manager-portal)
 
 # Create self-signed root
 $cert = New-SelfSignedCertificate -Type Custom -KeySpec Signature `
