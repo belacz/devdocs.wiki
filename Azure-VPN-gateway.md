@@ -15,4 +15,5 @@ New-SelfSignedCertificate -Type Custom -DnsName P2SChildCert -KeySpec Signature 
 -Signer $cert -TextExtension @("2.5.29.37={text}1.3.6.1.5.5.7.3.2")
 
 # Export private key (Git Bash)
-openssl pkcs12 -in [yourfile.pfx] -nocerts -out [drlive.key]
+1. Export client certificate from MMC as PFX
+2. openssl pkcs12 -in [yourfile.pfx] -nocerts -out [drlive.key]
