@@ -1,3 +1,6 @@
+# Configure a point-to-site VPN connection using Azure certificate authentication
+
+
 # Create self-signed root
 $cert = New-SelfSignedCertificate -Type Custom -KeySpec Signature `
 -Subject "CN=P2SRootCert" -KeyExportPolicy Exportable `
